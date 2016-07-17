@@ -19,7 +19,7 @@ The asset URL encoded parameter defines which operation to perform. The followin
         * **lastSeen** : List of last seen times for each location
         * **totalOutput** : Integrated output at each location over the course of deployment   
 * POST
-    * **current-data** : Used to add the latest data to the system. In order to access this, the client and the server must both have installed the same key. For this deployment this comes in the form of the output of ssh-keygen.  The following object is posted in the request body:
+    * **current-data** : Used to add the latest data to the system. In order to access this, the client and the server must both have installed the same key. For this deployment this comes in the form of the output of ssh-keygen.  This ensures authentication in the face of a standard http connection without SSL/TLS, due to limitations of the implementation server. The following object is posted in the request body:
         * **json** : Object containing the datapoint:
             * **panelOutput** : The panel output in W/m<sup>2</sup> of the datapoint
             * **shingleOutput** : The shingle output in W/m<sup>2</sup> of the datapoint
