@@ -1,5 +1,3 @@
-# API
-
 The API can be accessed with GET and POST requests to http://egr.gvsu.edu/~esm/data/
 
 ## List of Assets
